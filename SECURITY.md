@@ -1,5 +1,7 @@
 # Security policy
 
+> **This repository is archived.** It no longer accepts issues, pull requests or security reports, and no fixes will be released. You are welcome to fork it; see [ARCHIVE.md](ARCHIVE.md).
+
 ## Supported use
 
 Dietrich is intended only for documents that the operator owns or has explicit

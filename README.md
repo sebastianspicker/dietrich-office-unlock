@@ -1,5 +1,7 @@
 # Dietrich
 
+> **Archived proof of concept.** This repository is no longer maintained and is provided "as is", without warranty or support. This project shows that inspecting and removing protection from Office and PDF files you are authorized to modify can be done locally with open-source software, instead of buying a commercial password-recovery product. **Alternatives:** [msoffcrypto-tool](https://github.com/christian-intra2net/msoffcrypto-tool), [qpdf](https://github.com/qpdf/qpdf), [hashcat](https://hashcat.net/hashcat/), [Passware Kit](https://www.passware.com/). See [Alternatives](#alternatives).
+
 **The office picklock.**
 
 Dietrich is a local Python tool for documents you own or are authorized to
@@ -19,11 +21,13 @@ third-party documents.
 <details>
 <summary>Status and limitations</summary>
 
-Dietrich is independently developed experimental document-recovery software. Developed
-independently alongside my main professional work. Version 0.4.0a5 is an alpha: commands,
-Python APIs and output formats may change. Its format-specific capabilities and
-experimental operations are a foundation to review and test against your own documents,
-rather than a ready-to-use recovery service.
+**Project status: archived proof of concept.** This project shows that inspecting and
+removing protection from Office and PDF files you are authorized to modify can be done
+locally with open-source software, instead of buying a commercial password-recovery
+product. It is no longer maintained and is provided "as is". Review and test it before
+reuse; you are responsible for adapting it to your needs. Developed independently
+alongside my main professional work. The last state is version 0.4.0a5; commands,
+Python APIs and output formats are not stable.
 
 **Authorized use.** Use only documents you own or have explicit permission to
 modify. Password recovery and restriction removal grant no permission to access
@@ -33,10 +37,8 @@ intended Office or PDF viewer.
 
 </details>
 
-[![CI](https://github.com/sebastianspicker/dietrich-office-unlock/actions/workflows/ci.yml/badge.svg)](https://github.com/sebastianspicker/dietrich-office-unlock/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![Status: alpha](https://img.shields.io/badge/status-alpha-orange.svg)](docs/ALPHA.md)
 
 You get a command-line interface, a local graphical interface, an optional
 Textual terminal interface, and a small Python API.
@@ -337,6 +339,17 @@ sensitive. Trust boundaries and vulnerability reporting live in
 Focused notes cover [legacy binary Office](docs/research/LEGACY_BINARY.md),
 [OOXML signatures](docs/research/SIGNATURES.md), and
 [OOXML mutation research](docs/research/VIEWER_ROBUSTNESS.md).
+
+## Alternatives
+
+These projects cover the same ground and are maintained.
+
+| Project | What it is | Type | Link |
+| --- | --- | --- | --- |
+| msoffcrypto-tool | Decrypt and encrypt Office files with a known password | open source | [github.com](https://github.com/christian-intra2net/msoffcrypto-tool) |
+| qpdf | Inspect, decrypt and repair PDF files | open source | [github.com](https://github.com/qpdf/qpdf) |
+| hashcat | Password recovery, including Office and PDF hashes | open source | [hashcat.net](https://hashcat.net/hashcat/) |
+| Passware Kit | Password recovery and decryption suite | commercial | [passware.com](https://www.passware.com/) |
 
 ## License
 

@@ -7,6 +7,10 @@ All notable changes to Dietrich are recorded here. The format follows
 Dietrich is pre-1.0 alpha software: commands, Python APIs, and output formats
 can change between releases until a stable release is tagged.
 
+## [Archived] - 2026-12-07
+
+Archived. The repository is no longer maintained; see ARCHIVE.md.
+
 ## [Unreleased]
 
 ### Fixed
