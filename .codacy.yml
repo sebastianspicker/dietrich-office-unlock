@@ -1,0 +1,5 @@
+---
+# uv.lock stays analyzed so Trivy keeps scanning dependencies.
+exclude_paths:
+  - "scripts/benchmark_*.py"
+  - "scripts/check_distributions.py"
